@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NetShield Firewall privacy policy</title>
+<meta name="description" content="Privacy policy for NetShield Firewall, an Android app by Raveel.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../">All apps</a>
+<div class="head"><img src="../assets/netshield.png" alt="" width="64" height="64"><h1>NetShield Firewall privacy policy</h1></div>
+<p class="meta"><strong>Effective Date:</strong> December 3, 2026<br />
+<strong>Package Name:</strong> <code>com.raveel.netshield</code><br />
+<strong>Copyright:</strong> © 2026 Raveel. All rights reserved.</p>
+<h2>Summary</h2>
+<p class="lede">NetShield Firewall is an offline, on-device Android firewall. It does <strong>not</strong> collect, log, store, inspect, sell, or transmit your network traffic or personal data. The app does <strong>not</strong> declare the <code>android.permission.INTERNET</code> permission, so the Android operating system itself prevents NetShield Firewall from sending any data off your device.</p>
+<h2>How NetShield Firewall Uses Android <code>VpnService</code></h2>
+<p>NetShield Firewall uses Android's built-in <code>VpnService</code> API strictly on your device to block internet access for the specific apps you choose—without requiring root access:</p>
+<ol>
+<li><strong>Blocked Apps Only:</strong> When the firewall is active, NetShield Firewall checks whether your phone is currently on Wi-Fi or Mobile Data (SIM) and adds <strong>only</strong> the apps you marked as blocked for that network to a local VPN tunnel via <code>VpnService.<wbr>Builder.<wbr>addAllowedApplication(packageName)</code>.</li>
+<li><strong>Local Sinkhole (No Forwarding):</strong> The local TUN interface uses private local-only addresses (<code>10.215.173.1/32</code> and <code>fd00:1:fd00:1:fd00:1:fd00:1/<wbr>128</code>) and routes blocked IPv4 and IPv6 traffic into an on-device sinkhole. Incoming packets from blocked apps are immediately drained from the TUN descriptor and discarded in memory.</li>
+<li><strong>Unblocked Apps Bypass the VPN:</strong> Every app you allow is excluded from the local VPN interface and continues using your device's normal Wi-Fi or cellular connection directly with zero proxying or overhead.</li>
+<li><strong>No Remote VPN Server:</strong> NetShield Firewall never connects to any remote VPN server, proxy, DNS resolver, or external endpoint.</li>
+</ol>
+<h2>No Traffic Logging or Data Collection</h2>
+<ul>
+<li><strong>No Traffic Logs:</strong> NetShield Firewall does not log packet contents, IP addresses, domains, DNS queries, browsing history, or connection metadata—neither locally nor remotely.</li>
+<li><strong>No Analytics, Ads, or Tracking:</strong> The app contains no advertising SDKs, no analytics SDKs, no crash-reporting telemetry, and no third-party tracking libraries.</li>
+<li><strong>Local Configuration Only:</strong> Your firewall rules, display preferences, and internet schedules are stored solely on your device in private app storage (AndroidX DataStore Preferences). They are never uploaded to any server by NetShield Firewall.</li>
+</ul>
+<h2>Permissions Used</h2>
+<p>NetShield Firewall requests only the permissions required for its core on-device firewall and scheduling features:</p>
+<ul>
+<li><strong><code>ACCESS_NETWORK_STATE</code></strong>: Detects whether your device is connected to Wi-Fi, Mobile Data, or offline so the matching per-app rule set is applied automatically.</li>
+<li><strong><code>QUERY_ALL_PACKAGES</code></strong>: Lists installed apps on your device so you can choose which apps are allowed or blocked on Wi-Fi and Mobile Data. The list stays strictly on your device and is never transmitted.</li>
+<li><strong><code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_<wbr>SERVICE_<wbr>SPECIAL_<wbr>USE</code></strong>: Keeps the local firewall VPN service running reliably with a persistent status notification.</li>
+<li><strong><code>POST_NOTIFICATIONS</code></strong>: Displays the ongoing firewall status notification and alerts if a scheduled block needs VPN activation.</li>
+<li><strong><code>SCHEDULE_EXACT_ALARM</code></strong>: Triggers one-time and recurring weekly block schedules accurately at the start and end times you configure.</li>
+<li><strong><code>RECEIVE_BOOT_COMPLETED</code></strong>: Re-registers pending schedule alarms after your device restarts.</li>
+</ul>
+<h2>Data Deletion</h2>
+<p>You can clear all stored rules and schedules at any time inside the app via <strong>Settings -&gt; Emergency Reset</strong>, or by clearing the app's storage / uninstalling NetShield Firewall through Android settings.</p>
+<h2>Contact</h2>
+<p>For privacy questions about NetShield Firewall, contact the developer, Raveel, at <a href="mailto:devopstechai00@gmail.com">devopstechai00@gmail.com</a>.</p>
+</div>
+</body>
+</html>

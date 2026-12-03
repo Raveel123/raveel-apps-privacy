@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VitroPlay privacy policy</title>
+<meta name="description" content="Privacy policy for VitroPlay, an Android app by Raveel.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../">All apps</a>
+<div class="head"><img src="../assets/vitroplay.png" alt="" width="64" height="64"><h1>VitroPlay privacy policy</h1></div>
+<p class="meta"><strong>Effective Date:</strong> December 2, 2026<br />
+<strong>Developer:</strong> Raveel<br />
+<strong>Package ID:</strong> <code>com.raveel.vitroplay</code></p>
+<h2>1. Summary</h2>
+<p class="lede">VitroPlay is a 100% offline local music player. It plays only audio files stored locally on your device. <strong>Nothing ever leaves your device.</strong></p>
+<h2>2. Data Collection &amp; Sharing</h2>
+<ul>
+<li><strong>Personal data collected:</strong> None.</li>
+<li><strong>Data transmitted off-device:</strong> None. VitroPlay does <strong>not</strong> request or declare the <code>INTERNET</code> or <code>ACCESS_NETWORK_STATE</code> permissions and cannot connect to the internet.</li>
+<li><strong>Third-party SDKs:</strong> None. VitroPlay contains zero advertising SDKs, zero analytics, zero crash telemetry, and zero tracking libraries.</li>
+<li><strong>User accounts:</strong> None required or supported.</li>
+</ul>
+<h2>3. Local On-Device Storage</h2>
+<p>To provide core music player features, VitroPlay stores the following information strictly in private app storage on your device (Room database and AndroidX DataStore):
+- Custom playlists, favorites, and hidden track preferences
+- Local play counts and listening recap history
+- Equalizer presets and custom offline lyrics
+- Theme, appearance, and playback preferences</p>
+<p>If you choose to export a backup JSON file or <code>.m3u</code> playlist, the file is written only to the location you explicitly select via the Android Storage Access Framework (SAF). If you share an audio track, sharing is handled exclusively via Android's system share sheet using a scoped <code>FileProvider</code> URI.</p>
+<h2>4. Permissions Used</h2>
+<p>VitroPlay requests only the minimum permissions required for offline audio playback:
+- <strong><code>READ_MEDIA_AUDIO</code></strong> (Android 13+) / <strong><code>READ_EXTERNAL_STORAGE</code></strong> (Android 12 and below): Scans and plays local audio files stored on your device.
+- <strong><code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_<wbr>SERVICE_<wbr>MEDIA_<wbr>PLAYBACK</code></strong>: Keeps music playing reliably in the background when initiated by you.
+- <strong><code>POST_NOTIFICATIONS</code></strong> (Android 13+): Displays the media playback notification with transport controls while music is playing.
+- <strong><code>WAKE_LOCK</code></strong>: Prevents audio dropouts during playback when the screen turns off.</p>
+<h2>5. Children's Privacy</h2>
+<p>Because VitroPlay operates completely offline and collects no personal data of any kind, it does not knowingly collect data from children or any other users.</p>
+<h2>6. Contact</h2>
+<p>For privacy questions about VitroPlay, contact the developer, Raveel, at <a href="mailto:devopstechai00@gmail.com">devopstechai00@gmail.com</a>.</p>
+<p>© 2026 Raveel. All rights reserved.</p>
+</div>
+</body>
+</html>
