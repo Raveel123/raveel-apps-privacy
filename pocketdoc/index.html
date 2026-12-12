@@ -3,52 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PocketDoc OCR privacy policy</title>
-<meta name="description" content="Privacy policy for PocketDoc OCR, an Android app by Raveel.">
+<title>PocketDoc privacy policy</title>
+<meta name="description" content="Privacy policy for PocketDoc, an Android app by Raveel.">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <div class="wrap">
 <a class="back" href="../">All apps</a>
-<div class="head"><img src="../assets/pocketdoc.png" alt="" width="64" height="64"><h1>PocketDoc OCR privacy policy</h1></div>
+<div class="head"><img src="../assets/pocketdoc.png" alt="" width="64" height="64"><h1>PocketDoc privacy policy</h1></div>
 <p class="meta"><strong>Effective Date:</strong> December 3, 2026<br />
 <strong>Developer:</strong> Raveel<br />
-<strong>Package Name:</strong> <code>com.raveel.pocketdoc</code></p>
-<h2>Summary</h2>
-<p class="lede">PocketDoc OCR is a 100% offline, on-device document scanner and OCR utility. Your scanned images, PDFs, extracted text, and document metadata never leave your device.</p>
-<h2>Data Collection</h2>
-<p>PocketDoc OCR collects <strong>no</strong> personal data, <strong>no</strong> usage analytics, <strong>no</strong> crash telemetry, and <strong>no</strong> advertising identifiers.</p>
+<strong>Contact:</strong> devopstechai00@gmail.com</p>
+<p>PocketDoc is designed as a 100% offline document reader. Your privacy is built into the architecture of the application.</p>
+<h2>1. Data Collection</h2>
+<p class="lede">PocketDoc collects <strong>no personal data, usage data, crash logs, analytics, or advertising identifiers</strong>.</p>
 <ul>
-<li><strong>No network access:</strong> The app explicitly strips the <code>android.permission.INTERNET</code> and <code>android.<wbr>permission.<wbr>ACCESS_<wbr>NETWORK_<wbr>STATE</code> permissions from its merged release manifest. It cannot send or receive data over the internet.</li>
-<li><strong>No accounts or sign-in:</strong> No registration, cloud storage, or remote servers are used.</li>
-<li><strong>No ads or tracking:</strong> No advertising SDKs, analytics SDKs, or third-party trackers are included. The <code>com.<wbr>google.<wbr>android.<wbr>gms.<wbr>permission.<wbr>AD_<wbr>ID</code> permission is explicitly excluded.</li>
+<li>There are no analytics SDKs.</li>
+<li>There are no advertising SDKs.</li>
+<li>There is no user account, sign-in, or cloud sync.</li>
 </ul>
-<h2>On-Device Processing (OCR &amp; Image Enhancement)</h2>
+<h2>2. Network Access</h2>
+<p>PocketDoc requests <strong>no network permissions</strong> (<code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> are explicitly removed from the app manifest). Documents and user activity never leave your device.</p>
+<h2>3. Document, Folder &amp; Toolbox Access</h2>
+<p>PocketDoc opens, saves, and prints files strictly through Android's Storage Access Framework (<code>ACTION_OPEN_DOCUMENT</code>, <code>ACTION_OPEN_DOCUMENT_TREE</code>, <code>ACTION_CREATE_DOCUMENT</code>, <code>ACTION_VIEW</code>, and <code>ACTION_SEND</code>), Photo Picker, and Android's Print framework.</p>
 <ul>
-<li><strong>Optical Character Recognition (OCR):</strong> Text recognition runs entirely on your device using the bundled Google ML Kit Text Recognition v2 (Latin) model. Images and recognized text are processed locally in memory and are never uploaded to any server.</li>
-<li><strong>Image Cropping, Filters &amp; PDF Export:</strong> Perspective correction, image filters, ID card compositing, and PDF generation run strictly on your device using native Android graphics and PDF APIs.</li>
+<li>Read and write access is granted only to the specific files, images, or folders you select.</li>
+<li>Files, images, and PDF tool operations (images to PDF, PDF to images, merge, split, page edits, sign/mark up, and offline text-to-speech) are processed locally on your device and are never uploaded to external servers.</li>
+<li>The Scan to PDF feature uses the Google Play services scanner module, which runs on the device without requiring a camera permission inside PocketDoc.</li>
 </ul>
-<h2>Local Storage &amp; Backups</h2>
+<h2>4. Local App Storage</h2>
+<p>To provide Recent files, Favourites, Bookmarks, Reading Position memory, saved handwritten signatures, and Reading Preferences, PocketDoc stores the following strictly inside the app's private on-device database (<code>Room</code>, <code>DataStore</code>, and private app files):</p>
 <ul>
-<li>Scanned page images and generated PDFs are stored in the app's private internal storage directory on your device.</li>
-<li>Document titles, folder tags, page order, and extracted OCR text (used for local full-text search) are stored in an on-device Room database, and app preferences (theme, accent color, default PDF page size, default scan filter, and filename pattern) are stored locally in DataStore.</li>
-<li>Files only leave the app when you explicitly choose to <strong>Export/Save</strong> a PDF via Android's Storage Access Framework or <strong>Share</strong> a PDF/text via the Android share sheet (<code>FileProvider</code>).</li>
-<li>Note: Android Auto Backup (<code>android:allowBackup="true"</code>) is enabled by default in the manifest; if you have Android device backup enabled in your system settings, Android OS may include app data in your personal encrypted device backup according to <code>backup_rules.xml</code> and <code>data_extraction_rules.xml</code>.</li>
+<li>Document display names, file URIs, file sizes, and last opened timestamps</li>
+<li>Favourite flags, bookmarks, and saved page/scroll positions</li>
+<li>Optional handwritten signature image created by you inside the sign/mark up tool</li>
+<li>Display, font, theme, and orientation preferences</li>
 </ul>
-<h2>Permissions Used</h2>
-<ul>
-<li><strong><code>android.permission.CAMERA</code></strong>: Requested at runtime only when you open the scanner to photograph documents or ID cards. Camera frames are processed locally and are never transmitted off-device. You can also import images using the zero-permission Android Photo Picker without granting camera access.</li>
-<li><strong><code>com.<wbr>raveel.<wbr>pocketdoc.<wbr>DYNAMIC_<wbr>RECEIVER_<wbr>NOT_<wbr>EXPORTED_<wbr>PERMISSION</code></strong>: An internal signature-level permission automatically generated by AndroidX Core (<code>androidx.core</code>) to protect internal non-exported dynamic broadcast receivers on Android 13+. It grants no access to personal data.</li>
-</ul>
-<h2>Deleting Your Data</h2>
-<p>You control all data stored by PocketDoc OCR:</p>
-<ul>
-<li>Delete individual pages or entire documents directly inside the app (which immediately deletes the corresponding database rows and local JPEG/PDF files).</li>
-<li>Clear app data in Android System Settings or uninstall PocketDoc OCR to permanently remove all stored documents, OCR text, and preferences from your device.</li>
-</ul>
-<h2>Contact</h2>
-<p>For privacy questions about PocketDoc OCR, contact the developer, Raveel, at <a href="mailto:devopstechai00@gmail.com">devopstechai00@gmail.com</a>.</p>
-<p>© 2026 Raveel. All rights reserved.</p>
+<p><code>android:allowBackup</code> is set to <code>false</code>. Uninstalling the app or removing items inside the app deletes these records.</p>
+<h2>Deleting your data</h2>
+<p>The developer receives none of your data and holds no copy of it. To delete everything PocketDoc has stored, open Android Settings, then Apps, then PocketDoc, then Storage, and choose Clear data, or uninstall the app. Files you exported or shared yourself stay where you saved them.</p>
+<h2>5. Contact</h2>
+<p>For privacy questions about PocketDoc, contact the developer, Raveel, at <a href="mailto:devopstechai00@gmail.com">devopstechai00@gmail.com</a>.</p>
 </div>
 </body>
 </html>
