@@ -20,7 +20,7 @@
 <p>NetShield Firewall uses Android's built-in <code>VpnService</code> API strictly on your device to block internet access for the specific apps you choose—without requiring root access:</p>
 <ol>
 <li><strong>Blocked Apps Only:</strong> When the firewall is active, NetShield Firewall checks whether your phone is currently on Wi-Fi or Mobile Data (SIM) and adds <strong>only</strong> the apps you marked as blocked for that network to a local VPN tunnel via <code>VpnService.<wbr>Builder.<wbr>addAllowedApplication(packageName)</code>.</li>
-<li><strong>Local Sinkhole (No Forwarding):</strong> The local TUN interface uses private local-only addresses (<code>10.215.173.1/32</code> and <code>fd00:1:fd00:1:fd00:1:fd00:1/<wbr>128</code>) and routes blocked IPv4 and IPv6 traffic into an on-device sinkhole. Incoming packets from blocked apps are immediately drained from the TUN descriptor and discarded in memory.</li>
+<li><strong>Local Sinkhole (No Forwarding):</strong> The local TUN interface uses private local-only addresses (<code>10.1.10.1/32</code> and <code>fd00:1:fd00:1::1/128</code>) and routes blocked IPv4 and IPv6 traffic into an on-device sinkhole. Incoming packets from blocked apps are immediately drained from the TUN descriptor and discarded in memory.</li>
 <li><strong>Unblocked Apps Bypass the VPN:</strong> Every app you allow is excluded from the local VPN interface and continues using your device's normal Wi-Fi or cellular connection directly with zero proxying or overhead.</li>
 <li><strong>No Remote VPN Server:</strong> NetShield Firewall never connects to any remote VPN server, proxy, DNS resolver, or external endpoint.</li>
 </ol>

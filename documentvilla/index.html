@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocumentVilla privacy policy</title>
+<meta name="description" content="Privacy policy for DocumentVilla, an Android app by Raveel.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../">All apps</a>
+<div class="head"><img src="../assets/documentvilla.png" alt="" width="64" height="64"><h1>DocumentVilla privacy policy</h1></div>
+<p class="meta"><strong>Effective Date:</strong> December 3, 2026<br />
+<strong>Developer:</strong> Raveel<br />
+<strong>Contact:</strong> devopstechai00@gmail.com</p>
+<p>DocumentVilla is designed as a 100% offline document reader. Your privacy is built into the architecture of the application.</p>
+<h2>1. Data Collection</h2>
+<p class="lede">DocumentVilla collects <strong>no personal data, usage data, crash logs, analytics, or advertising identifiers</strong>.</p>
+<ul>
+<li>There are no analytics SDKs.</li>
+<li>There are no advertising SDKs.</li>
+<li>There is no user account, sign-in, or cloud sync.</li>
+</ul>
+<h2>2. Network Access</h2>
+<p>DocumentVilla requests <strong>no network permissions</strong> (<code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> are explicitly removed from the app manifest). Documents and user activity never leave your device.</p>
+<h2>3. Document, Folder &amp; Toolbox Access</h2>
+<p>DocumentVilla opens, saves, and prints files strictly through Android's Storage Access Framework (<code>ACTION_OPEN_DOCUMENT</code>, <code>ACTION_OPEN_DOCUMENT_TREE</code>, <code>ACTION_CREATE_DOCUMENT</code>, <code>ACTION_VIEW</code>, and <code>ACTION_SEND</code>), Photo Picker, and Android's Print framework.</p>
+<ul>
+<li>Read and write access is granted only to the specific files, images, or folders you select.</li>
+<li>Files, images, and PDF tool operations (images to PDF, PDF to images, merge, split, page edits, sign/mark up, and offline text-to-speech) are processed locally on your device and are never uploaded to external servers.</li>
+<li>The Scan to PDF feature uses the Google Play services scanner module, which runs on the device without requiring a camera permission inside DocumentVilla.</li>
+</ul>
+<h2>4. Local App Storage</h2>
+<p>To provide Recent files, Favourites, Bookmarks, Reading Position memory, saved handwritten signatures, and Reading Preferences, DocumentVilla stores the following strictly inside the app's private on-device database (<code>Room</code>, <code>DataStore</code>, and private app files):</p>
+<ul>
+<li>Document display names, file URIs, file sizes, and last opened timestamps</li>
+<li>Favourite flags, bookmarks, and saved page/scroll positions</li>
+<li>Optional handwritten signature image created by you inside the sign/mark up tool</li>
+<li>Display, font, theme, and orientation preferences</li>
+</ul>
+<p><code>android:allowBackup</code> is set to <code>false</code>. Uninstalling the app or removing items inside the app deletes these records.</p>
+<h2>Deleting your data</h2>
+<p>The developer receives none of your data and holds no copy of it. To delete everything DocumentVilla has stored, open Android Settings, then Apps, then DocumentVilla, then Storage, and choose Clear data, or uninstall the app. Files you exported or shared yourself stay where you saved them.</p>
+<h2>5. Contact</h2>
+<p>For privacy questions about DocumentVilla, contact the developer, Raveel, at <a href="mailto:devopstechai00@gmail.com">devopstechai00@gmail.com</a>.</p>
+</div>
+</body>
+</html>
