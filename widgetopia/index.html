@@ -11,24 +11,32 @@
 <div class="wrap">
 <a class="back" href="../">All apps</a>
 <div class="head"><img src="../assets/widgetopia.png" alt="" width="64" height="64"><h1>Widgetopia privacy policy</h1></div>
-<p class="meta"><strong>Effective Date:</strong> December 17, 2026<br />
+<p class="meta"><strong>Effective Date:</strong> December 18, 2026<br />
 <strong>Developer:</strong> Raveel<br />
 <strong>Contact:</strong> devopstechai00@gmail.com</p>
-<p>Widgetopia is a home screen widget, look, wallpaper and font app. It works fully offline and has no accounts, ads or analytics.</p>
+<p>Widgetopia is a home screen widget, look, wallpaper and font app. It has no accounts, ads or analytics and keeps your data on your device. The only feature that uses the internet is the optional Weather widgets, described in section 2.</p>
 <h2>1. Data Collection</h2>
 <p class="lede">Widgetopia does <strong>not</strong> collect, store on any server, track or share personal information, usage analytics, crash reports or advertising identifiers. There are no analytics or advertising libraries in the app.</p>
-<h2>2. Network Access</h2>
-<p>The app does not have the <code>INTERNET</code> permission and makes no network requests of its own.</p>
+<h2>2. Network Access and Weather Widgets</h2>
+<p>Widgetopia uses the internet for one thing: the Weather widgets. While a weather widget is on your home screen, the app asks MET Norway (the Norwegian Meteorological Institute, <code>api.met.no</code>) for a forecast for the city you chose in that widget's settings, at most about once an hour.</p>
+<ul>
+<li>What is sent: the latitude and longitude of the chosen city (rounded to four decimals) and the app name and version. As with any internet request, MET Norway also sees your device's IP address and may keep it in its server logs; see <a href="https://www.met.no/en/About-us/privacy">MET Norway's privacy statement</a>.</li>
+<li>What is not sent: your device location (the app has no location permission), your name, your account, advertising identifiers or any other personal data. The developer receives none of it.</li>
+<li>If you do not add a weather widget, nothing is sent. No other part of the app uses the network.</li>
+<li>The last forecast is saved in the app's private storage so the widget can still show it when you are offline.</li>
+</ul>
+<p>Forecast data is provided by MET Norway under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> licence. Widgetopia reformats it for display. MET Norway does not endorse this app.</p>
 <h2>3. Permissions</h2>
 <ul>
 <li>Calendar (<code>READ_CALENDAR</code>, optional): lets the agenda widget show your upcoming events. Events are read on your device when the widget updates and are never stored by the app or sent anywhere. You can decline and use every other widget.</li>
+<li>Internet (<code>INTERNET</code>): used only by the Weather widgets, as described in section 2.</li>
 <li>Wallpaper (<code>SET_WALLPAPER</code>): applies the wallpaper you choose.</li>
 <li>Photos: photo widgets use the Android system photo picker, so the app only receives the pictures you pick and needs no storage permission.</li>
 </ul>
 <h2>4. Purchases</h2>
 <p>The optional one-time unlock is handled entirely by Google Play. Widgetopia does not see or store your payment details.</p>
 <h2>5. Data Stored on Your Device</h2>
-<p>Your setups, widget designs, notes, fonts and settings are stored only in the app's private storage on your device. <code>android:allowBackup</code> is set to <code>false</code>. If you export a setup file, it is saved where you choose. Uninstalling the app deletes the data stored by the app.</p>
+<p>Your setups, widget designs, notes, fonts, settings and the last weather forecast are stored only in the app's private storage on your device. <code>android:allowBackup</code> is set to <code>false</code>. If you export a setup file, it is saved where you choose. Uninstalling the app deletes the data stored by the app.</p>
 <h2>Deleting your data</h2>
 <p>The developer receives none of your data and holds no copy of it. To delete everything Widgetopia has stored, open Android Settings, then Apps, then Widgetopia, then Storage, and choose Clear data, or uninstall the app. Files you exported or shared yourself stay where you saved them.</p>
 <h2>6. Contact</h2>
