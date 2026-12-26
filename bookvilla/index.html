@@ -12,17 +12,25 @@
 <a class="back" href="../">All apps</a>
 <div class="head"><img src="../assets/bookvilla.png" alt="" width="64" height="64"><h1>BookVilla privacy policy</h1></div>
 <p class="meta">Effective date: 2026</p>
-<p>BookVilla is designed to be a private, offline wooden book cabinet on your device.</p>
+<p>BookVilla is a private book cabinet on your device. It works offline. The one feature that uses the internet, online book search, is off until you turn it on.</p>
 <h2>Data Collection</h2>
-<p class="lede">BookVilla does <strong>not</strong> collect, transmit, sell, or share any personal data, reading history, bookmarks, highlights, notes, reading journal statistics, library contents, analytics, or crash telemetry.</p>
+<p class="lede">The developer does <strong>not</strong> receive, collect, sell or share any data from BookVilla. Your reading history, bookmarks, highlights, notes, reading journal statistics and library contents stay on your device, and there are no analytics and no crash telemetry. The only data that leaves your device is what online book search sends to Project Gutenberg, described below, and only if you turn it on.</p>
+<h2>Online Book Search (optional)</h2>
+<ul>
+<li>Online book search is <strong>off</strong> when you install BookVilla. Until you turn it on, BookVilla makes no internet connection.</li>
+<li>When it is on, BookVilla connects to Project Gutenberg (gutenberg.org), and only when you open the search page, search or download a book. Project Gutenberg then receives your search words, the language you choose, the book you ask for and your internet (IP) address, as any website you visit does. Its own privacy policy applies: <a href="https://www.gutenberg.org/policy/privacy_policy.html">Project Gutenberg privacy policy</a>.</li>
+<li>These connections are encrypted. BookVilla sends no name, account, device identifier or reading data, and the developer receives nothing.</li>
+<li>You can turn it off again at any time in Settings.</li>
+</ul>
 <h2>Offline Operation and Permissions</h2>
 <ul>
-<li>BookVilla requests <strong>no Android permissions</strong> (<code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> are explicitly removed from the app manifest).</li>
+<li>BookVilla requests one Android permission, <code>INTERNET</code>, used only for online book search as described above.</li>
 <li>There are no accounts, no sign-in, no cloud sync, no ads, and no third-party analytics SDKs.</li>
 <li>All books and documents you add (EPUB, PDF, DOCX, TXT, Markdown, HTML, FB2, CBZ) are copied strictly into BookVilla's private local storage on your device so they remain readable even if you move or delete the original file. Removing a book from BookVilla deletes only BookVilla's local copy.</li>
-<li>HTML-based books are displayed in a sandboxed local WebView with JavaScript disabled, network loading blocked, and no file access outside the opened book.</li>
+<li>HTML-based books are displayed in a sandboxed local WebView with JavaScript disabled, network loading blocked, and no file access outside the opened book. EPUB pages are kept off the internet too, so a book cannot load anything from a website.</li>
+<li>The reading view of a PDF is made on your device and stored beside the PDF.</li>
 <li>Read aloud uses Android's built-in on-device Text-to-Speech service (<code>android.<wbr>intent.<wbr>action.<wbr>TTS_<wbr>SERVICE</code>).</li>
-<li>When you choose Look up or Share on a passage, or open one of the free library links, Android hands that text or link to the app you use for it, such as a dictionary or browser. That app's own privacy policy applies. BookVilla sends nothing by itself.</li>
+<li>When you choose Look up or Share on a passage, or open one of the free library links, Android hands that text or link to the app you use for it, such as a dictionary or browser. That app's own privacy policy applies. BookVilla itself does not send it anywhere.</li>
 <li>Reading journal metrics (minutes read per day, books finished, streaks) and annotations (bookmarks, highlights, notes) are stored exclusively on your device.</li>
 </ul>
 <h2>Backups</h2>
