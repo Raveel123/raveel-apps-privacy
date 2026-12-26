@@ -11,36 +11,51 @@
 <div class="wrap">
 <a class="back" href="../">All apps</a>
 <div class="head"><img src="../assets/vitroplay.png" alt="" width="64" height="64"><h1>VitroPlay privacy policy</h1></div>
-<p class="meta"><strong>Effective Date:</strong> December 2, 2026<br />
+<p class="meta"><strong>Effective Date:</strong> December 26, 2026<br />
 <strong>Developer:</strong> Raveel<br />
 <strong>Package ID:</strong> <code>com.raveel.vitroplay</code></p>
 <h2>1. Summary</h2>
-<p class="lede">VitroPlay is a 100% offline local music player. It plays only audio files stored locally on your device. <strong>Nothing ever leaves your device.</strong></p>
+<p class="lede">VitroPlay plays the music on your phone without the internet. From version 1.3 it can also play live radio. Radio is off until you turn it on in the app, and it is the only part of VitroPlay that uses the internet. VitroPlay has no account, no ads and no tracking, and the developer receives none of your data.</p>
 <h2>2. Data Collection &amp; Sharing</h2>
 <ul>
-<li><strong>Personal data collected:</strong> None.</li>
-<li><strong>Data transmitted off-device:</strong> None. VitroPlay does <strong>not</strong> request or declare the <code>INTERNET</code> or <code>ACCESS_NETWORK_STATE</code> permissions and cannot connect to the internet.</li>
-<li><strong>Third-party SDKs:</strong> None. VitroPlay contains zero advertising SDKs, zero analytics, zero crash telemetry, and zero tracking libraries.</li>
+<li><strong>Personal data collected by the developer:</strong> None. VitroPlay has no server of its own.</li>
+<li><strong>Third-party SDKs:</strong> None for ads, analytics, crash reports or tracking.</li>
 <li><strong>User accounts:</strong> None required or supported.</li>
 </ul>
-<h2>3. Local On-Device Storage</h2>
-<p>To provide core music player features, VitroPlay stores the following information strictly in private app storage on your device (Room database and AndroidX DataStore):
-- Custom playlists, favorites, and hidden track preferences
-- Local play counts and listening recap history
-- Equalizer presets and custom offline lyrics
-- Theme, appearance, and playback preferences</p>
-<p>If you choose to export a backup JSON file or <code>.m3u</code> playlist, the file is written only to the location you explicitly select via the Android Storage Access Framework (SAF). If you share an audio track, sharing is handled exclusively via Android's system share sheet using a scoped <code>FileProvider</code> URI.</p>
-<h2>4. Permissions Used</h2>
-<p>VitroPlay requests only the minimum permissions required for offline audio playback:
-- <strong><code>READ_MEDIA_AUDIO</code></strong> (Android 13+) / <strong><code>READ_EXTERNAL_STORAGE</code></strong> (Android 12 and below): Scans and plays local audio files stored on your device.
-- <strong><code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_<wbr>SERVICE_<wbr>MEDIA_<wbr>PLAYBACK</code></strong>: Keeps music playing reliably in the background when initiated by you.
-- <strong><code>POST_NOTIFICATIONS</code></strong> (Android 13+): Displays the media playback notification with transport controls while music is playing.
-- <strong><code>WAKE_LOCK</code></strong>: Prevents audio dropouts during playback when the screen turns off.</p>
-<h2>5. Children's Privacy</h2>
-<p>Because VitroPlay operates completely offline and collects no personal data of any kind, it does not knowingly collect data from children or any other users.</p>
+<h2>3. Live radio</h2>
+<ul>
+<li>Radio starts working only after you tap "Turn on radio". You can turn it off again in Settings at any time; playback then stops and the app makes no connections.</li>
+<li>The station list is part of the app. Browsing or searching it uses no internet.</li>
+<li>When you play a station, your phone connects straight to that station's streaming service. Like any website you open, that service sees your IP address, the time and a general player name ("RadioPlayer"). VitroPlay sends it no name, no account, no device identifier and nothing about your music.</li>
+<li>Each station is run by its own broadcaster under its own privacy policy. VitroPlay does not control what stations do with their connection records.</li>
+<li>If your version of VitroPlay shows a Record button, recordings are saved only in the app's private storage on your phone. They are never uploaded, and you can delete them in the app.</li>
+</ul>
+<h2>4. Local On-Device Storage</h2>
+<p>VitroPlay keeps the following only in its private storage on your phone:</p>
+<ul>
+<li>Playlists, favourite songs and stations, and hidden tracks</li>
+<li>Play counts and listening recap history</li>
+<li>The last queue and your place in long tracks, so you can continue where you stopped</li>
+<li>Song names, artists, albums and cover pictures you change in the app (your music files themselves are not changed)</li>
+<li>Equalizer presets, volume booster level and your own lyrics</li>
+<li>Look, playback and radio settings</li>
+</ul>
+<p>Files leave the app only when you do it yourself: exporting a backup or <code>.m3u</code> playlist to a place you choose, sharing a song through Android's share menu, or saving a ringtone to your phone's sound list. A cover picture is chosen with Android's own photo picker, so the app sees only the picture you pick.</p>
+<p>If you connect your phone to a car with Android Auto, or use voice commands, the names of your songs, playlists and stations are shown to Google's Android Auto and Assistant apps on your phone, so that they can display and play them.</p>
+<h2>5. Permissions Used</h2>
+<ul>
+<li><strong><code>READ_MEDIA_AUDIO</code></strong> (Android 13+) / <strong><code>READ_EXTERNAL_STORAGE</code></strong> (Android 12 and below): finds and plays the audio files on your phone.</li>
+<li><strong><code>INTERNET</code></strong>: plays live radio, only after you turn radio on.</li>
+<li><strong><code>WRITE_EXTERNAL_STORAGE</code></strong> (Android 9 and below only): saves a ringtone you made to your phone's sound list.</li>
+<li><strong><code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_<wbr>SERVICE_<wbr>MEDIA_<wbr>PLAYBACK</code></strong>: keeps music or radio playing in the background after you start it.</li>
+<li><strong><code>POST_NOTIFICATIONS</code></strong> (Android 13+): shows the playback notification with its controls.</li>
+<li><strong><code>WAKE_LOCK</code></strong>: prevents interruptions while the screen is off.</li>
+</ul>
+<h2>6. Children's Privacy</h2>
+<p>VitroPlay is not directed at children. It collects no personal data from anyone, including children.</p>
 <h2>Deleting your data</h2>
 <p>The developer receives none of your data and holds no copy of it. To delete everything VitroPlay has stored, open Android Settings, then Apps, then VitroPlay, then Storage, and choose Clear data, or uninstall the app. Files you exported or shared yourself stay where you saved them.</p>
-<h2>6. Contact</h2>
+<h2>7. Contact</h2>
 <p>For privacy questions about VitroPlay, contact the developer, Raveel, at <a href="mailto:devopstechai00@gmail.com">devopstechai00@gmail.com</a>.</p>
 <p>© 2026 Raveel. All rights reserved.</p>
 </div>
